@@ -1,6 +1,7 @@
 import { homepageImages } from "@/content/images";
 import { waLink } from "@/lib/site";
 import IKImage from "./shared/IKImage";
+import Link from "next/link";
 import type { Dictionary } from "@/lib/i18n/types";
 import type { Locale } from "@/lib/i18n/config";
 import Section from "./shared/Section";
@@ -13,10 +14,9 @@ interface Props {
 
 /**
  * Services — editorial, alternating image/text rows (not a generic grid).
- * Future route: /[locale]/services/[category].
+ * Items with `page` link to /[locale]/services/[id].
  */
 export default function Services({ locale, dictionary }: Props) {
-  void locale;
   const serviceImages = homepageImages.services;
 
   return (
@@ -62,7 +62,16 @@ export default function Services({ locale, dictionary }: Props) {
                 </h3>
                 <p className="mt-3 text-mist-200">{service.description}</p>
 
-                {/* Enquiry goes straight to WhatsApp — no service detail pages in the MVP. */}
+                {service.page && (
+                  <Link
+                    href={`/${locale}/services/${service.id}`}
+                    aria-label={`${dictionary.cta.learnMore}: ${service.title}`}
+                    className="mr-6 mt-4 inline-flex items-center text-sm font-semibold text-mist-100 underline underline-offset-4 hover:text-signal-400"
+                  >
+                    {dictionary.cta.learnMore}
+                  </Link>
+                )}
+                {/* Enquiry goes straight to WhatsApp. */}
                 <a
                   href={waLink(`${dictionary.cta.enquireMessage} ${service.title}`)}
                   target="_blank"

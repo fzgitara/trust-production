@@ -5,6 +5,9 @@ import type { Dictionary } from "../types";
  * `TODO` strings mark facts still to be confirmed with the business.
  */
 const en: Dictionary = {
+  seo: {
+    homeTitle: "Sound System & Stage Rental Gresik, Surabaya | Trust Production",
+  },
   nav: {
     home: "Home",
     services: "Services",
@@ -23,6 +26,7 @@ const en: Dictionary = {
       "Hello Trust Production, I'd like to ask about the following service:",
     seeRecentEvents: "See Recent Events",
     viewGallery: "View Gallery",
+    learnMore: "Learn more",
     backToTop: "Back to top",
   },
   header: {
@@ -34,7 +38,7 @@ const en: Dictionary = {
     eyebrow: "Event Production & Rental",
     headline: "We Are Ready to Make Your Event Production Extraordinary!",
     subheadline:
-      "End-to-end event organization, sound, stage, and lighting for weddings, corporate, concerts, schools, communities, and private events.",
+      "End-to-end event organization, sound, stage, and lighting for weddings, corporate, concerts, schools, communities, and private events in Gresik, Surabaya, Sidoarjo, and surrounding areas.",
     imageAlt: "Production stage with lighting rig — real equipment & setup",
     trustItems: [
       { value: "50+", label: "events delivered", confirmed: true },
@@ -66,6 +70,14 @@ const en: Dictionary = {
           "PA, monitors, microphones, and mixing for clear, balanced audio for every audience.",
         imageAlt: "Sound system and mixing console on stage",
         imagePublicId: "services/sound/cover",
+        page: {
+          title: "Sound System Rental in Gresik, Surabaya & Sidoarjo",
+          description: "Sound system rental for concerts and events in Gresik, Surabaya, and Sidoarjo: Turbosound, JBL, D&B, and Midas M32 mixers.",
+          body: [
+            "Trust Production rents sound systems for concerts, school, community, and other events in Gresik, Surabaya, Sidoarjo, and surrounding areas.",
+            "Each system is put together to match the size of the event, from main PA, subwoofers, side fill, and stage monitors to digital mixers for front of house and monitors.",
+          ],
+        },
       },
       {
         id: "stage",
@@ -74,6 +86,14 @@ const en: Dictionary = {
           "Stage, risers, truss, and catwalks built to the scale of your event — sturdy and safe.",
         imageAlt: "Lit stage and truss structure",
         imagePublicId: "services/stage/cover",
+        page: {
+          title: "Stage & Rigging Rental in Gresik, Surabaya & Sidoarjo",
+          description: "Stage, rigging, and barricade rental for concerts and events in Gresik, Surabaya, Sidoarjo, and surrounding areas.",
+          body: [
+            "Trust Production rents stages and rigging for concerts, school, community, and other events in Gresik, Surabaya, Sidoarjo, and surrounding areas.",
+            "Stage and rigging sizes follow the venue and the size of the event, with drum risers, a front of house platform, and barricades when needed.",
+          ],
+        },
       },
       {
         id: "lighting",
@@ -82,6 +102,14 @@ const en: Dictionary = {
           "Stage and ambient lighting, color wash, and follow spots to set the right mood.",
         imageAlt: "Stage lighting rig with color wash",
         imagePublicId: "services/lighting/cover",
+        page: {
+          title: "Stage Lighting Rental in Gresik, Surabaya & Sidoarjo",
+          description: "Stage lighting rental in Gresik, Surabaya, and Sidoarjo: moving beams, LED pars, fresnels, strobes, follow spot, and hazers.",
+          body: [
+            "Trust Production rents stage lighting for concerts, school, community, and other events in Gresik, Surabaya, Sidoarjo, and surrounding areas.",
+            "The lighting setup follows the stage size and the event concept, controlled from an Avolites console.",
+          ],
+        },
       },
       {
         id: "production",
@@ -112,7 +140,7 @@ const en: Dictionary = {
     eyebrow: "Portfolio",
     heading: "Recent Productions",
     intro:
-      "Real events we’ve produced. Details will be filled in once data is verified.",
+      "Real events we’ve produced.",
     placeholder: {
       heading: "Full portfolio coming soon",
       text: "We’re compiling documentation of real events. Reach out to see our work or discuss your event.",
@@ -166,7 +194,7 @@ const en: Dictionary = {
     },
   },
   footer: {
-    tagline: "Event organizer, sound system, stage, and supporting production. TODO: official tagline.", // TODO: confirm tagline
+    tagline: "Event organizer, sound system, stage, and supporting production in Gresik, Surabaya, Sidoarjo, and surrounding areas.", // TODO: confirm tagline
     navTitle: "Navigation",
     contactTitle: "Contact",
     legalTitle: "Legal",
@@ -178,6 +206,11 @@ const en: Dictionary = {
     provides: "What we provided",
     gallery: "Gallery",
     close: "Close",
+  },
+  servicePage: {
+    back: "Back to services",
+    equipment: "Equipment we have used",
+    events: "Events we have worked on",
   },
   misc: {
     eventTypeTags: {

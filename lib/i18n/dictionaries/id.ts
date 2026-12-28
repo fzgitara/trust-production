@@ -5,6 +5,9 @@ import type { Dictionary } from "../types";
  * `TODO` strings mark facts still to be confirmed with the business.
  */
 const id: Dictionary = {
+  seo: {
+    homeTitle: "Sewa Sound System & Panggung Gresik, Surabaya | Trust Production",
+  },
   nav: {
     home: "Beranda",
     services: "Layanan",
@@ -23,6 +26,7 @@ const id: Dictionary = {
       "Halo Trust Production, saya ingin bertanya tentang layanan berikut:",
     seeRecentEvents: "Lihat Acara Terbaru",
     viewGallery: "Lihat Galeri",
+    learnMore: "Selengkapnya",
     backToTop: "Kembali ke atas",
   },
   header: {
@@ -34,7 +38,7 @@ const id: Dictionary = {
     eyebrow: "Event Production & Rental",
     headline: "Kami Siap Menjadikan Produksi Acara Anda Luar Biasa!",
     subheadline:
-      "Organisasi acara end-to-end, sound system, panggung, dan lighting untuk pernikahan, korporat, konser, sekolah, komunitas, dan acara privat.",
+      "Organisasi acara end-to-end, sound system, panggung, dan lighting untuk pernikahan, korporat, konser, sekolah, komunitas, dan acara privat di Gresik, Surabaya, Sidoarjo, dan sekitarnya.",
     imageAlt: "Panggung produksi dengan rig lighting — teknologi & set-up nyata",
     trustItems: [
       { value: "50+", label: "acara yang telah dikerjakan", confirmed: true },
@@ -66,6 +70,14 @@ const id: Dictionary = {
           "PA, monitor, mikrofon, dan mixing untuk memastikan suara jernih dan seimbang bagi seluruh audiens.",
         imageAlt: "Sound system dan konsol mixing di atas panggung",
         imagePublicId: "services/sound/cover",
+        page: {
+          title: "Sewa Sound System Gresik, Surabaya & Sidoarjo",
+          description: "Sewa sound system untuk konser dan acara di Gresik, Surabaya, Sidoarjo: Turbosound, JBL, D&B, dan mixer Midas M32.",
+          body: [
+            "Trust Production menyewakan sound system untuk konser, acara sekolah, komunitas, dan acara lainnya di Gresik, Surabaya, Sidoarjo, dan sekitarnya.",
+            "Sistem disusun sesuai skala acara, mulai dari main PA, subwoofer, side fill, dan monitor panggung sampai mixer digital untuk FOH dan monitor.",
+          ],
+        },
       },
       {
         id: "stage",
@@ -74,6 +86,14 @@ const id: Dictionary = {
           "Stage, riser, truss, dan catwalk sesuai skala acara, dipasang kokoh dan aman.",
         imageAlt: "Panggung dan struktur truss yang dinyalakan",
         imagePublicId: "services/stage/cover",
+        page: {
+          title: "Sewa Panggung & Rigging Gresik, Surabaya & Sidoarjo",
+          description: "Sewa panggung, rigging, dan barikade untuk konser dan acara di Gresik, Surabaya, Sidoarjo, dan sekitarnya.",
+          body: [
+            "Trust Production menyewakan panggung dan rigging untuk konser, acara sekolah, komunitas, dan acara lainnya di Gresik, Surabaya, Sidoarjo, dan sekitarnya.",
+            "Ukuran panggung dan rigging disesuaikan dengan lokasi dan skala acara, lengkap dengan level drum, area FOH, dan barikade bila dibutuhkan.",
+          ],
+        },
       },
       {
         id: "lighting",
@@ -82,6 +102,14 @@ const id: Dictionary = {
           "Pencahayaan panggung dan ambient, color wash, hingga follow spot untuk suasana yang tepat.",
         imageAlt: "Tata cahaya panggung dengan color wash",
         imagePublicId: "services/lighting/cover",
+        page: {
+          title: "Sewa Lighting Panggung Gresik, Surabaya & Sidoarjo",
+          description: "Sewa lighting panggung di Gresik, Surabaya, Sidoarjo: moving beam, parled, fresnel, strobo, follow spot, dan hazer.",
+          body: [
+            "Trust Production menyewakan lighting panggung untuk konser, acara sekolah, komunitas, dan acara lainnya di Gresik, Surabaya, Sidoarjo, dan sekitarnya.",
+            "Konfigurasi lampu disesuaikan dengan ukuran panggung dan konsep acara, dikendalikan lewat mixing console Avolites.",
+          ],
+        },
       },
       {
         id: "production",
@@ -112,7 +140,7 @@ const id: Dictionary = {
     eyebrow: "Portofolio",
     heading: "Produksi Terbaru",
     intro:
-      "Aktivitas acara nyata yang telah kami kerjakan. Detail akan diisi setelah data terverifikasi.",
+      "Aktivitas acara nyata yang telah kami kerjakan.",
     placeholder: {
       heading: "Portofolio penuh akan segera hadir",
       text: "Kami sedang mengumpulkan dokumentasi acara nyata. Hubungi kami untuk melihat hasil karya atau berdiskusi tentang acara Anda.",
@@ -165,7 +193,7 @@ const id: Dictionary = {
     },
   },
   footer: {
-    tagline: "Organizer acara, sound system, panggung, dan produksi pendukung.", // TODO: confirm tagline
+    tagline: "Organizer acara, sound system, panggung, dan produksi pendukung di Gresik, Surabaya, Sidoarjo, dan sekitarnya.", // TODO: confirm tagline
     navTitle: "Navigasi",
     contactTitle: "Kontak",
     legalTitle: "Legal",
@@ -177,6 +205,11 @@ const id: Dictionary = {
     provides: "Yang kami sediakan",
     gallery: "Galeri",
     close: "Tutup",
+  },
+  servicePage: {
+    back: "Kembali ke layanan",
+    equipment: "Peralatan yang pernah kami pakai",
+    events: "Acara yang pernah kami kerjakan",
   },
   misc: {
     eventTypeTags: {

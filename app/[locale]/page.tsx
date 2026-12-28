@@ -31,11 +31,11 @@ export async function generateMetadata({
   const alternates = localeAlternates(locale);
 
   return {
-    title: dict.hero.headline,
+    title: { absolute: dict.seo.homeTitle },
     description: dict.hero.subheadline,
     alternates,
     openGraph: {
-      title: dict.hero.headline,
+      title: dict.seo.homeTitle,
       description: dict.hero.subheadline,
       url: alternates.canonical,
       images: [ogImage(homepageImages.hero.publicId)],
@@ -64,6 +64,7 @@ export default async function HomePage({ params }: HomeProps) {
     email: site.email,
     telephone: `+${site.whatsappNumber}`,
     sameAs: site.social.instagram ? [site.social.instagram] : [],
+    areaServed: site.serviceCities,
     inLanguage: locale,
   };
 

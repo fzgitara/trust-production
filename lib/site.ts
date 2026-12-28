@@ -20,8 +20,9 @@ export const site = {
   /** Phone Number. */
   phone: "", // TODO: confirm phone number
 
-  /** Service area / coverage. */
-  serviceArea: "", // TODO: confirm service area / coverage city(ies)
+  /** Service area / coverage (plus surrounding areas). */
+  serviceArea: "Gresik, Surabaya, Sidoarjo",
+  serviceCities: ["Gresik", "Surabaya", "Sidoarjo"],
 
   /** Response-time statement — only include when confirmed by the business. */
   responseTime: "", // TODO: confirm (or leave empty and hide in UI)

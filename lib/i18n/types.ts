@@ -7,6 +7,9 @@ import type { Locale } from "./config";
  * they are placeholders, never invented facts.
  */
 export interface Dictionary {
+  seo: {
+    homeTitle: string;
+  };
   nav: {
     home: string;
     services: string;
@@ -25,6 +28,7 @@ export interface Dictionary {
     enquireMessage: string;
     seeRecentEvents: string;
     viewGallery: string;
+    learnMore: string;
     backToTop: string;
   };
   header: {
@@ -121,6 +125,11 @@ export interface Dictionary {
     gallery: string;
     close: string;
   };
+  servicePage: {
+    back: string;
+    equipment: string;
+    events: string;
+  };
   misc: {
     eventTypeTags: Record<string, string>; // localized labels for event type filters
   };
@@ -139,6 +148,14 @@ export interface ServiceItem {
   description: string;
   imageAlt: string;
   imagePublicId: string; // relative public id under the services folder
+  /** Present => the service has its own page at /[locale]/services/[id]. */
+  page?: ServicePageText;
+}
+
+export interface ServicePageText {
+  title: string;
+  description: string;
+  body: string[];
 }
 
 export interface WhyUsPoint {
